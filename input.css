@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.full-px{
+    @apply px-4 md:px-6 xl:px-40
+}
+
+
+.full-py{
+    @apply py-5 md:py-24 xl:py-[120px]
+}
+
+
+.full-h2{
+    @apply font-bold text-4xl md:text-5xl xl:text-7xl text-[#a11b1b] text-center mb-12 lg:mb-24
+}
+
+.order-container{
+    @apply flex flex-col gap-2 items-center w-[140px] xl:w-[190px]
+}
+
+.t-head{
+    @apply text-4xl xl:text-6xl
+}
+
+.td{
+    @apply md:text-3xl text-xl text-[#675E54] font-bold
+}
+
+*{
+    font-family: Economica;
+}
+
+h1,h2,a,.hero>p,#address{
+    font-family: Raleway;
+}
+
+#hero{
+    background-image: url("./img/hero_bg.jpg");
+    background-position: bottom;
+    background-size: cover;
+}
+
+
+#menu,#introduction{
+    background-image: url("./img/section_our_menu_bg.jpg");
+    background-size: cover;
+}
+
+#find-us-heading{
+    margin-bottom: 24px;
+}
+
+table{
+    width: 95vw;
+    max-width: 400px;
+}
+
+@media screen and (max-width:1280px) {
+    table{
+    width: 100%;
+    max-width: unset;
+}
+}

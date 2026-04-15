@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="./output.css" rel="stylesheet">
+    </link>
+    <link rel="icon" type="image/x-icon" href="./img/sakura_logo.svg">
+    <title>Sakura Ramen</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Economica:wght@400;700&family=Raleway:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="absolute w-full z-10 flex justify-center full-px">
+        <!-- #region header -->
+        <div class="flex w-full justify-between h-[112px] max-w-[1440px] items-center">
+            <img class="h-12 md:h-16" src="./img/sakura_logo.svg" alt="sakura-logo">
+
+            <div>
+                <ul class="flex gap-4 items-center text-white text-2xl">
+                    <li class="hover:underline hidden xl:block">
+                        <a href="#menu-headline">MENU</a>
+                    </li>
+                    <li class="hover:underline hidden xl:block" id="nav-hide">
+                        <a href="#find-us-headline">LOCATION</a>
+                    </li>
+                    <li class="hover:underline hidden xl:block">
+                        <a href="#footer-container">ABOUT</a>
+                    </li>
+
+                    <a class="flex px-2 py-1 gap-2 bg-[#9f0908] hover:bg-red-600 text-white rounded-lg border border-white"
+                        href="tel:017656564534">
+                        <img src="./img/phone.svg" alt="phone">
+                        <p id="phone-number">017656564534</p>
+                    </a>
+
+                </ul>
+            </div>
+
+        </div>
+        <!-- #endregion -->
+    </header>
+    <main class="flex flex-col">
+        <section id="hero" class="h-[100vh] w-full text-white relative">
+            <!-- #region hero -->
+            <div class="absolute m-auto h-fit w-fit right-0 left-0 top-0 bottom-40 text-center hero">
+                <h1 class="font-bold text-6xl md:text-7xl xl:text-8xl">SAKURA RAMEN</h1>
+                <p class="text-lg md:text-xl xl:text-2xl">THE BEST RAMEN IN TOWN</p>
+            </div>
+            <!-- #endregion -->
+        </section>
+
+        <section id="introduction" class="full-py full-px flex flex-col items-center" aria-labelledby="introduction-heading">
+            <h2 id="introduction-heading" class="full-h2">Willkommen</h2>
+            <div class="max-w-5xl text-center text-black/90 space-y-6 text-xl">
+                <p>Mitten im Herzen Münchens erwartet Sie ein Ort voller Genuss, an dem chinesische Ramen lebendig werden. Nur wenige Minuten vom Englischen Garten entfernt laden wir Sie ein, vielfältige kulinarische Erlebnisse zu entdecken, die jeden Geschmack treffen.</p>
+                <p>Unsere Leidenschaft gilt der Ramen – frisch, aromatisch und mit viel Liebe zubereitet. Dabei achten wir darauf, dass wirklich jeder bei uns fündig wird.</p>
+                <p>Kommen Sie vorbei und genießen Sie echte chinesische Ramen – ganz entspannt, ganz nah.</p>
+            </div>
+        </section>
+
+        <section class="full-py full-px flex flex-col items-center">
+            <!-- #region order-->
+            <h2 class="full-h2">HOW TO ORDER</h2>
+
+            <div class="flex flex-col md:flex-row items-center w-full gap-4 md:gap-20 xl:gap-44 justify-center">
+
+                <div class="order-container">
+                    <img class="w-24 xl:w-32" src="./img/noodle.svg" alt="n?||d?oodlejump">
+                    <p class="text-center text-4xl xl:text-6xl font-bold">Pick your noodle</p>
+                </div>
+
+                <div class="order-container">
+                    <img class="w-24 xl:w-32" src="./img/broth.svg" alt="warmes wasser mit geschmack">
+                    <p class="text-center text-4xl xl:text-6xl font-bold">Pick your broth</p>
+                </div>
+
+                <div class="order-container">
+                    <img class="w-24 xl:w-32" src="./img/egg.svg" alt="Eierchen">
+                    <p class="text-center text-4xl xl:text-6xl font-bold">Add your toppings</p>
+                </div>
+
+            </div>
+            <!-- #endregion -->
+        </section>
+
+        <section id="menu" class="full-py full-px flex flex-col items-center">
+            <!-- #region menu -->
+            <h2 class="full-h2">OUR MENU</h2>
+
+            <div class="wrapper flex flex-col max-w-[1440px] w-full gap-14">
+
+
+
+                <div class="flex flex-col md:flex-row items-center gap-4 md:gap-20">
+
+                    <img class="w-[290px] xl:w-[340px]" src="./img/R1.png" alt="Tonkotsu">
+                    <div>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <th class="t-head text-start" colspan="2">Tonkotsu Ramen</th>
+                                </tr>
+                                <tr>
+                                    <td class="td">CHICKEN</td>
+                                    <td class="td text-end">11.95€</td>
+                                </tr>
+                                <tr>
+                                    <td class="td">BEEF</td>
+                                    <td class="td text-end">12.95€</td>
+                                </tr>
+                                <tr>
+                                    <td class="td">SHRIMP</td>
+                                    <td class="td text-end">13.95€</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row-reverse md:self-end items-center gap-4 md:gap-20">
+
+                    <img class="w-[290px] xl:w-[340px]" src="./img/R2.png" alt="Miso">
+
+                    <div>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <th class="t-head text-start" colspan="2">Spicy Miso Ramen</th>
+                                </tr>
+                                <tr>
+                                    <td class="td">CHICKEN</td>
+                                    <td class="td text-end">11.95€</td>
+                                </tr>
+                                <tr>
+                                    <td class="td">BEEF</td>
+                                    <td class="td text-end">12.95€</td>
+                                </tr>
+                                <tr>
+                                    <td class="td">SHRIMP</td>
+                                    <td class="td text-end">13.95€</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-4 md:gap-20">
+
+                    <img class="w-[290px] xl:w-[340px]" src="./img/R3.png" alt="Shio">
+
+                    <div>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <th class="t-head text-start" colspan="2">Shio Ramen</th>
+                                </tr>
+                                <tr>
+                                    <td class="td">CHICKEN</td>
+                                    <td class="td text-end">11.95€</td>
+                                </tr>
+                                <tr>
+                                    <td class="td">BEEF</td>
+                                    <td class="td text-end">12.95€</td>
+                                </tr>
+                                <tr>
+                                    <td class="td">SHRIMP</td>
+                                    <td class="td text-end">13.95€</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <!-- #endregion -->
+        </section>
+
+        <!-- #region find-us -->
+
+        <section class="full-py pb-0! md:pb-0 xl:pb-0 flex flex-col items-center">
+
+            <h2 id="find-us-heading" class="full-h2 mb-6">FIND US AT</h2>
+
+            <div class="flex gap-2 items-center">
+                <img src="./img/map_marker.svg" alt="marker">
+                <p id="address" class="text-xl md:text-2xl xl:text-4xl">Kapuzinerstraße 31, Münschen, 80337</p>
+            </div>
+
+
+            <iframe class="w-full h-[600px] mt-14 md:mt-24"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d332.9009638510777!2d11.561123504261653!3d48.125517604297265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479ddf44d01affc5%3A0xe7a07e0710be63e8!2sKapuzinerstra%C3%9Fe%2031%2C%2080337%20M%C3%BCnchen!5e0!3m2!1sde!2sde!4v1697741709051!5m2!1sde!2sde"
+                style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </section>
+        <!-- #endregion -->
+    </main>
+
+    <footer class="h-20 xl:h-36 w-full bg-black flex justify-center full-px">
+        <div class="max-w-[1440px] flex justify-between w-full items-center">
+            <div>
+                <img class="hidden md:block" src="./img/sakura_ramen_logo_and_text.svg" alt="footer-logo">
+                <img class="block md:hidden h-8" src="./img/sakura_logo.svg" alt="footer-logo">
+            </div>
+            <div class="flex gap-3">
+                <a href="#">
+                    <img class="h-7 md:h-10" src="./img/tripadvisor_logo.svg" alt="tripadvisor_logo">
+                </a>
+                <a href="https://m.facebook.com/profile.php?id=155740817782458" target="_blank">
+                    <img class="h-7 md:h-10" src="./img/facebook_logo.svg" alt="facebook_logo">
+                </a>
+                <a href="#">
+                    <img class="h-7 md:h-10" src="./img/instagram_logo.svg" alt="instagram_logo">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
